@@ -1,0 +1,679 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D72F48000100FE9935 /* ShopCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D52F48000100FE9935 /* ShopCore */; };
+		A1B2C3D82F48000100FE9935 /* ShopCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D62F48000100FE9935 /* ShopCore */; };
+		D111D3682F47736200FE9935 /* ShopAppClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = D111D35C2F47736100FE9935 /* ShopAppClip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D111D3662F47736200FE9935 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D111D3422F4772EC00FE9935 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D111D35B2F47736100FE9935;
+			remoteInfo = ShopAppClip;
+		};
+		D111D3A42F4788CD00FE9935 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D111D3422F4772EC00FE9935 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D111D3492F4772EC00FE9935;
+			remoteInfo = ShopAppClipPreview;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D111D36D2F47736200FE9935 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				D111D3682F47736200FE9935 /* ShopAppClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D11096122F47F28A002B15FF /* Take Home Challenge - Mobile Engineer - iOS V2.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Take Home Challenge - Mobile Engineer - iOS V2.pdf"; sourceTree = "<group>"; };
+		D11096132F480102002B15FF /* SUBMISSION_CHECKLIST.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SUBMISSION_CHECKLIST.md; sourceTree = "<group>"; };
+		D11096142F48010A002B15FF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		D11096172F48078F002B15FF /* DECISION_LOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DECISION_LOG.md; sourceTree = "<group>"; };
+		D111D34A2F4772EC00FE9935 /* ShopAppClipPreview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShopAppClipPreview.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D111D35C2F47736100FE9935 /* ShopAppClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShopAppClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D111D3A02F4788CD00FE9935 /* ShopAppClipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShopAppClipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D111D3692F47736200FE9935 /* Exceptions for "ShopAppClip" folder in "ShopAppClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D111D35B2F47736100FE9935 /* ShopAppClip */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D111D34C2F4772EC00FE9935 /* ShopAppClipPreview */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShopAppClipPreview;
+			sourceTree = "<group>";
+		};
+		D111D35D2F47736100FE9935 /* ShopAppClip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D111D3692F47736200FE9935 /* Exceptions for "ShopAppClip" folder in "ShopAppClip" target */,
+			);
+			path = ShopAppClip;
+			sourceTree = "<group>";
+		};
+		D111D3A12F4788CD00FE9935 /* ShopAppClipTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShopAppClipTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D111D3472F4772EC00FE9935 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D3592F47736100FE9935 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D72F48000100FE9935 /* ShopCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D39D2F4788CD00FE9935 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D82F48000100FE9935 /* ShopCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D111D3412F4772EC00FE9935 = {
+			isa = PBXGroup;
+			children = (
+				D11096132F480102002B15FF /* SUBMISSION_CHECKLIST.md */,
+				D11096172F48078F002B15FF /* DECISION_LOG.md */,
+				D11096142F48010A002B15FF /* README.md */,
+				D11096122F47F28A002B15FF /* Take Home Challenge - Mobile Engineer - iOS V2.pdf */,
+				D111D34C2F4772EC00FE9935 /* ShopAppClipPreview */,
+				D111D35D2F47736100FE9935 /* ShopAppClip */,
+				D111D3A12F4788CD00FE9935 /* ShopAppClipTests */,
+				D111D34B2F4772EC00FE9935 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D111D34B2F4772EC00FE9935 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D111D34A2F4772EC00FE9935 /* ShopAppClipPreview.app */,
+				D111D35C2F47736100FE9935 /* ShopAppClip.app */,
+				D111D3A02F4788CD00FE9935 /* ShopAppClipTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D111D3492F4772EC00FE9935 /* ShopAppClipPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D111D3552F4772EE00FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClipPreview" */;
+			buildPhases = (
+				D111D3462F4772EC00FE9935 /* Sources */,
+				D111D3472F4772EC00FE9935 /* Frameworks */,
+				D111D3482F4772EC00FE9935 /* Resources */,
+				D111D36D2F47736200FE9935 /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D111D3672F47736200FE9935 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D111D34C2F4772EC00FE9935 /* ShopAppClipPreview */,
+			);
+			name = ShopAppClipPreview;
+			packageProductDependencies = (
+			);
+			productName = ShopAppClipPreview;
+			productReference = D111D34A2F4772EC00FE9935 /* ShopAppClipPreview.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D111D35B2F47736100FE9935 /* ShopAppClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D111D36A2F47736200FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClip" */;
+			buildPhases = (
+				D111D3582F47736100FE9935 /* Sources */,
+				D111D3592F47736100FE9935 /* Frameworks */,
+				D111D35A2F47736100FE9935 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D111D35D2F47736100FE9935 /* ShopAppClip */,
+			);
+			name = ShopAppClip;
+			packageProductDependencies = (
+				A1B2C3D52F48000100FE9935 /* ShopCore */,
+			);
+			productName = ShopAppClip;
+			productReference = D111D35C2F47736100FE9935 /* ShopAppClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		D111D39F2F4788CD00FE9935 /* ShopAppClipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D111D3A62F4788CD00FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClipTests" */;
+			buildPhases = (
+				D111D39C2F4788CD00FE9935 /* Sources */,
+				D111D39D2F4788CD00FE9935 /* Frameworks */,
+				D111D39E2F4788CD00FE9935 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D111D3A52F4788CD00FE9935 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D111D3A12F4788CD00FE9935 /* ShopAppClipTests */,
+			);
+			name = ShopAppClipTests;
+			packageProductDependencies = (
+				A1B2C3D62F48000100FE9935 /* ShopCore */,
+			);
+			productName = ShopAppClipTests;
+			productReference = D111D3A02F4788CD00FE9935 /* ShopAppClipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D111D3422F4772EC00FE9935 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					D111D3492F4772EC00FE9935 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					D111D35B2F47736100FE9935 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					D111D39F2F4788CD00FE9935 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = D111D3492F4772EC00FE9935;
+					};
+				};
+			};
+			buildConfigurationList = D111D3452F4772EC00FE9935 /* Build configuration list for PBXProject "ShopAppClipPreview" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D111D3412F4772EC00FE9935;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1B2C3D42F48000100FE9935 /* XCLocalSwiftPackageReference "ShopCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D111D34B2F4772EC00FE9935 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D111D3492F4772EC00FE9935 /* ShopAppClipPreview */,
+				D111D35B2F47736100FE9935 /* ShopAppClip */,
+				D111D39F2F4788CD00FE9935 /* ShopAppClipTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D111D3482F4772EC00FE9935 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D35A2F47736100FE9935 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D39E2F4788CD00FE9935 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D111D3462F4772EC00FE9935 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D3582F47736100FE9935 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D111D39C2F4788CD00FE9935 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D111D3672F47736200FE9935 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D111D35B2F47736100FE9935 /* ShopAppClip */;
+			targetProxy = D111D3662F47736200FE9935 /* PBXContainerItemProxy */;
+		};
+		D111D3A52F4788CD00FE9935 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D111D3492F4772EC00FE9935 /* ShopAppClipPreview */;
+			targetProxy = D111D3A42F4788CD00FE9935 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D111D3532F4772EE00FE9935 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D111D3542F4772EE00FE9935 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D111D3562F4772EE00FE9935 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D111D3572F4772EE00FE9935 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D111D36B2F47736200FE9935 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShopAppClip/ShopAppClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShopAppClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShopAppClipPreview;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D111D36C2F47736200FE9935 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ShopAppClip/ShopAppClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShopAppClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShopAppClipPreview;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D111D3A72F4788CD00FE9935 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview.ShopAppClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShopAppClipPreview.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShopAppClipPreview";
+			};
+			name = Debug;
+		};
+		D111D3A82F4788CD00FE9935 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9ZFK399Y3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hintuitionai.com.ShopAppClipPreview.ShopAppClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShopAppClipPreview.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShopAppClipPreview";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D111D3452F4772EC00FE9935 /* Build configuration list for PBXProject "ShopAppClipPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D111D3532F4772EE00FE9935 /* Debug */,
+				D111D3542F4772EE00FE9935 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D111D3552F4772EE00FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClipPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D111D3562F4772EE00FE9935 /* Debug */,
+				D111D3572F4772EE00FE9935 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D111D36A2F47736200FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D111D36B2F47736200FE9935 /* Debug */,
+				D111D36C2F47736200FE9935 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D111D3A62F4788CD00FE9935 /* Build configuration list for PBXNativeTarget "ShopAppClipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D111D3A72F4788CD00FE9935 /* Debug */,
+				D111D3A82F4788CD00FE9935 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A1B2C3D42F48000100FE9935 /* XCLocalSwiftPackageReference "ShopCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ShopCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D52F48000100FE9935 /* ShopCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D42F48000100FE9935 /* XCLocalSwiftPackageReference "ShopCore" */;
+			productName = ShopCore;
+		};
+		A1B2C3D62F48000100FE9935 /* ShopCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D42F48000100FE9935 /* XCLocalSwiftPackageReference "ShopCore" */;
+			productName = ShopCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D111D3422F4772EC00FE9935 /* Project object */;
+}
