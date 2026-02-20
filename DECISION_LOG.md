@@ -51,6 +51,7 @@ Rejected/avoided:
 ## 4) Verification
 
 - Unit tests passed in `ShopAppClipTests` (route parsing, repository parsing/fallback, cart math, deep-link resolution).
+  - To run: open `ShopAppClipPreview.xcodeproj` → select the `ShopAppClipPreview` scheme → Product → Test (⌘U).
 - Manual QA executed using `SUBMISSION_CHECKLIST.md` covering deep links, catalog/details/cart flows, error/loading/empty states, and accessibility checks.
 
 ## 5) What I Would Improve With More Time

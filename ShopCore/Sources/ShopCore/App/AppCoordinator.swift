@@ -85,6 +85,10 @@ public final class AppCoordinator: ObservableObject {
         }
     }
 
+    public func reloadProductsAsync() async {
+        await loadProducts(force: true)
+    }
+
     public func product(for handle: String) -> Product? {
         guard case let .loaded(products) = productsState else {
             return nil

@@ -21,9 +21,6 @@ struct CatalogView: View {
                         .accessibilityHint("Opens product details")
                     }
                     .listStyle(.plain)
-                    .refreshable {
-                        viewModel.refresh()
-                    }
                 },
                 loading: {
                     ProgressView("Loading products…")
@@ -42,6 +39,9 @@ struct CatalogView: View {
                     }
                 }
             )
+            .refreshable {
+                await coordinator.reloadProductsAsync()
+            }
             .navigationTitle("Products")
             .navigationDestination(for: AppRoute.self) { route in
                 switch route {
@@ -86,11 +86,13 @@ struct CatalogView: View {
                         .padding(10)
                         .background(.thinMaterial)
                         .accessibilityAddTraits(.isStaticText)
-                        .onAppear {
-                            DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
-                                coordinator.bannerMessage = nil
-                            }
-                        }
+                }
+            }
+            .onChange(of: coordinator.bannerMessage) { _, newMessage in
+                guard newMessage != nil else { return }
+                Task {
+                    try? await Task.sleep(for: .seconds(2))
+                    coordinator.bannerMessage = nil
                 }
             }
         }

@@ -48,7 +48,7 @@ struct CartView: View {
 
                     Section("Summary") {
                         summaryRow(title: "Subtotal", amount: viewModel.summary.subtotal)
-                        summaryRow(title: "Total", amount: viewModel.summary.total)
+                        summaryRow(title: "Total (excl. tax)", amount: viewModel.summary.total)
                         HStack {
                             Text("Items")
                             Spacer()

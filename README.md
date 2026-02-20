@@ -15,7 +15,10 @@ Set `_XCAppClipURL` in the `ShopAppClip` run scheme to validate deep links:
 - Catalog: `https://shop.reactivapp.com/collections/all`
 - Product: `https://shop.reactivapp.com/product/{product-handle}`
 
-Example handles depend on the live feed content.
+Example handles from the live feed (see `ProductRepository.defaultFeedURL`):
+- `unisex-hoodie`
+- `reactiv-hoodie`
+- `unisex-heavy-blend-full-zip-hooded-sweatshirt-black`
 
 ## How To Run
 
@@ -28,7 +31,7 @@ Example handles depend on the live feed content.
 
 1. Set `_XCAppClipURL=https://shop.reactivapp.com/collections/all` and run.
 Expected: catalog loads with products, or an error state with retry.
-2. Set `_XCAppClipURL=https://shop.reactivapp.com/product/{valid-handle}` and run.
+2. Set `_XCAppClipURL=https://shop.reactivapp.com/product/unisex-hoodie` and run.
 Expected: app opens product route immediately; details view shows loading state until feed resolves.
 3. Set `_XCAppClipURL=https://shop.reactivapp.com/product/non-existent-handle` and run.
 Expected: fallback to catalog with user-friendly message.
@@ -94,8 +97,11 @@ flowchart TD
 | Decision log deliverable | `DECISION_LOG.md` | Checklist review |
 | No extra feature scope creep | Only required flows + quality states | Scope review |
 
-## Test Files Included
+## Running Tests
 
+Select the `ShopAppClipPreview` scheme in Xcode and run Product → Test (⌘U).
+
+Test files:
 - `ShopAppClipTests/RouteParserTests.swift`
 - `ShopAppClipTests/ProductRepositoryTests.swift`
 - `ShopAppClipTests/CartAndRouteResolutionTests.swift`

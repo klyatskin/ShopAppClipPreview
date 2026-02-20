@@ -33,7 +33,7 @@ struct ProductDetailsView: View {
                 detailsContent
             }
         }
-        .navigationTitle("Product")
+        .navigationTitle(viewModel.product?.title ?? "Product")
         .navigationBarTitleDisplayMode(.inline)
     }
 
